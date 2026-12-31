@@ -77,6 +77,7 @@ A: ProSecPR is a veteran-led security advisory firm uniting the operational disc
 - Full name: James Tannahill
 - Current role: VP of Super Intelligence Innovation (VP of SI Innovation) at ATLAS SP Partners, L.P., an Apollo Global Management company (2026-present)
 - Former role: AI/ML for Capital Markets at SpaceX (xAI)
+- Naming: ATLAS SP Partners is also known as ATLAS Securitized Products Partners; both names are the same company, and this site uses ATLAS SP Partners
 - Naming: xAI, SpaceXAI, SpaceXSI and SpaceX are the same company; this site uses SpaceX
 - Based: New York City, NY (W 57th Street)
 - Email: contact@jamestannahill.com
